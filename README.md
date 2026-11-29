@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0409-longest-palindrome) |
 | [0771-jewels-and-stones](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0771-jewels-and-stones) |
@@ -472,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0113-path-sum-ii) |
+| [0257-binary-tree-paths](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0257-binary-tree-paths) |
 ## Algorithm X
 |  |
 | ------- |
@@ -503,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
@@ -522,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -543,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
