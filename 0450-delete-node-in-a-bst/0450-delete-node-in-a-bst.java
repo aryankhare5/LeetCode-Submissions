@@ -21,7 +21,8 @@ class Solution {
 
         else if(key> root.val) root.right = deleteNode(root.right, key);
 
-        else{    if(root.left!=null && root.right!=null){
+        else{    
+            if(root.left!=null && root.right!=null){
                 int max = maxValue(root.left, Integer.MIN_VALUE);
                 root.val = max;
                 root.left = deleteNode(root.left, max);
