@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0041-first-missing-positive) |
+| [0076-minimum-window-substring](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
+| [0076-minimum-window-substring](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0392-is-subsequence) |
@@ -633,6 +635,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0076-minimum-window-substring) |
 | [0643-maximum-average-subarray-i](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0643-maximum-average-subarray-i) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
