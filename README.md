@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0645-set-mismatch) |
+| [0705-design-hashset](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1748-sum-of-unique-elements) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -469,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0328-odd-even-linked-list) |
+| [0705-design-hashset](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -477,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0705-design-hashset](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0901-online-stock-span) |
 ## Counting Sort
@@ -667,4 +671,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0215-kth-largest-element-in-an-array) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
