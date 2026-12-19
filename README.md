@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2956-find-common-elements-between-two-arrays](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3046-split-the-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3151-special-array-i](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3151-special-array-i) |
+| [3467-transform-array-by-parity](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3467-transform-array-by-parity) |
 ## Matrix
 |  |
 | ------- |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2404-most-frequent-even-element) |
 | [3046-split-the-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3046-split-the-array) |
+| [3467-transform-array-by-parity](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3467-transform-array-by-parity) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2164-sort-even-and-odd-indices-independently](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2418-sort-the-people](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2418-sort-the-people) |
+| [3467-transform-array-by-parity](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3467-transform-array-by-parity) |
 ## Enumeration
 |  |
 | ------- |
