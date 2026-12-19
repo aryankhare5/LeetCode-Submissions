@@ -1,23 +1,15 @@
 class Solution {
     public boolean isPossibleToSplit(int[] arr) {
-        HashMap<Integer, Integer> m1 = new HashMap<>();
-        HashMap<Integer, Integer> m2 = new HashMap<>();
-        int n = arr.length;
+        HashMap<Integer, Integer> map = new HashMap<>();
 
-        for(int i=0; i<n; i++){
-            if(!m1.containsKey(arr[i])){
-                m1.put(arr[i], 1);
-            }else{
-                if(!m2.containsKey(arr[i])){
-                    m2.put(arr[i], 1);
-                }else{
-                    return false;
-                }
-                
+        for(int i = 0; i < arr.length; i++) {
+            map.put(arr[i], map.getOrDefault(arr[i], 0) + 1);
+
+            if(map.get(arr[i]) > 2) {
+                return false;
             }
         }
 
-        return (m1.size() + m2.size()) == arr.length;
-
+        return true;
     }
 }
