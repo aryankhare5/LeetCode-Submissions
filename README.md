@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2558-take-gifts-from-the-richest-pile](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3046-split-the-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3046-split-the-array) |
+| [3151-special-array-i](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3151-special-array-i) |
 ## Matrix
 |  |
 | ------- |
