@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2418-sort-the-people) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3046-split-the-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3046-split-the-array) |
 ## Matrix
 |  |
 | ------- |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2404-most-frequent-even-element](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2418-sort-the-people) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3046-split-the-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3046-split-the-array) |
 ## String
 |  |
 | ------- |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2341-maximum-number-of-pairs-in-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2404-most-frequent-even-element) |
+| [3046-split-the-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/3046-split-the-array) |
 ## Prefix Sum
 |  |
 | ------- |
