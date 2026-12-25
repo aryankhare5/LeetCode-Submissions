@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -749,4 +750,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0692-top-k-frequent-words) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
