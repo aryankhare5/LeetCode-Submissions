@@ -495,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0128-longest-consecutive-sequence) |
+| [1971-find-if-path-exists-in-graph](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Memoization
 |  |
 | ------- |
@@ -633,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0965-univalued-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -685,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0797-all-paths-from-source-to-target](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0965-univalued-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## DP on Trees
 |  |
@@ -736,6 +739,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/0841-keys-and-rooms) |
+| [1971-find-if-path-exists-in-graph](https://github.com/aryankhare5/LeetCode-Submissions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
