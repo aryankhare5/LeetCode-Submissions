@@ -24,15 +24,15 @@ class Solution {
             int count =0;
 
             for(int j=0; j<n; j++){
-                if(i!=j && dist[i][j] <= distanceThreshold){
+                if(i!=j && dist[i][j] <= distanceThreshold){       // i != j → Don't count the same city.
                     count++;
                 }
             }
 
-            if(count <= minCount){
-                minCount = count;
-                city = i;
-            }
+            if(count <= minCount){                  //- minCount = Smallest reachable-city count found so far.
+                minCount = count;                  //- city = Index of the city having that count.
+                city = i;                          // baadme bhi agr same num ki city mili toh vo lelenge 
+            }                                     // thats why we also take (count = minCount) condition  
         }
 
         return city;
